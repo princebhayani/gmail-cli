@@ -1,0 +1,46 @@
+{
+  "name": "gmail-cli",
+  "version": "1.0.0",
+  "description": "Gmail from the terminal: OAuth, read, send, search, and manage mail",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "pgm": "dist/index.js",
+    "pgm-cli": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"**/*.ts\"",
+    "format:check": "prettier --check \"**/*.ts\""
+  },
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "colorette": "^2.0.20",
+    "dotenv": "^16.4.5",
+    "google-auth-library": "^9.15.0",
+    "html-to-text": "^9.0.5",
+    "open": "^10.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.16.0",
+    "@types/node": "^22.10.1",
+    "eslint": "^9.16.0",
+    "prettier": "^3.4.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.16.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["gmail", "cli", "oauth", "email", "terminal"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/princebhayani/gmail-cli.git"
+  },
+  "license": "MIT"
+}

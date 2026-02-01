@@ -1,0 +1,20 @@
+# Dependencies and dev artifacts 
+node_modules
+*.tsbuildinfo
+
+# Secrets and local env 
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# IDE and OS
+.idea
+.vscode
+.DS_Store
+Thumbs.db
+coverage
+
+
