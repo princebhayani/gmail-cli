@@ -1,4 +1,5 @@
 # Gmail CLI
+![alt text](image.png)
 
 A terminal client for Gmail: sign in with Google OAuth, read and search mail, send and reply, archive, label, and more. **Standalone CLI** — no server required. OAuth and Gmail run entirely inside the CLI; tokens are stored locally on your machine.
 
